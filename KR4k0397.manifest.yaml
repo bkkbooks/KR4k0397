@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR4k0397_001.yaml, hash: 'sha256:e10a3f6c1ed3680d326f3e2c5e66eb2b43d5c1735b61349be514e6fb32373bb7'}
+  - {seq: 1, filename: KR4k0397_001.yaml, hash: 'sha256:89fecedc51c2f3bff8543b5dca84b88727dd7875a0d4a452c88e224fc3cc5995'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4k0397_001.markers.yaml, hash: 'sha256:b6bf54fd8b44642d27dc6ebe332e663f0e1e9b01bd5f017b79f7d4ee5423d53d'}
+  - {seq: 1, role: markers, filename: assets/KR4k0397_001.markers.yaml, hash: 'sha256:1cdc238fd1307079e7531a5071849ef1020e8c7412cee155ca08921f2ecb461b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 孝子傳
   type: section
   level: 1
-hash: sha256:64c8ec58ea5a1135d3d154631752ca516c529796037d01989c98e76243c92adb
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:aa5922846fcc64cf9b5bba09b3d9a3bc9a8bd41e65d64b57324aec4d30c31637
