@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 孝子傳原平墓下有數十畝田不屬原平每農月耕者袒裸原平不欲使慢其墳墓乃歸賣家資買此田三農之月輒束帶垂泣躬自耕墾義熙中華寶父從軍時寶八歲其父語寶曰吾還當營婚冠值咸陽喪亂吉凶兩絕寶年六十不冠妻舉言流涕展勤少失父與母居時多蚊勤臥母床下以身當之
-  hash: sha256:22a460cf71d1d0751289871380f0641a6238656766e0e4e04e3fb1b14f268a62
+  text: 孝子傳原平墓下有數十畝田不屬原平每農月耕者袒裸原平不欲使慢其墳墓乃歸賣家資買此田三農之月輒束帶垂泣躬自耕墾義熙中華寶父從軍時寶八歲其父語寶曰吾還當營婚冠值咸陽喪亂吉凶兩絶寶年六十不冠妻舉言流涕展勤少失父與母居時多蚊勤臥母床下以身當之
+  hash: sha256:1879d5828b5fa03cca7073f98c0dae98975885757aa0d233d1a17c6e1dabb0ae
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR4k0397_CHANT_001-1a.1-h}
 metadata:
@@ -15,4 +15,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR4k0397.xml
-hash: sha256:89fecedc51c2f3bff8543b5dca84b88727dd7875a0d4a452c88e224fc3cc5995
+hash: sha256:e10a3f6c1ed3680d326f3e2c5e66eb2b43d5c1735b61349be514e6fb32373bb7
